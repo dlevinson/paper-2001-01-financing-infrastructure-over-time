@@ -1,0 +1,7 @@
+workbook,sheet,max_row,max_column,nonempty_cells_observed,formula_cells_observed,sample_cells
+code/legacy/model_spreadsheets/modernized/fixed_cost_allocation_model.xlsx,1 over X,92,8,87,57,A1=X | B1=1/X | A2=1 | B2==1/A2 | A3==A2+1 | B3==1/A3 | A4==A3+1 | B4==1/A4
+code/legacy/model_spreadsheets/modernized/fixed_cost_allocation_model.xlsx,"AC,MC",68,30,579,495,"B2=TC=a*Q^1.05 | C2=TC=a*Q^0.95 | D2=TC=a*Q^1 | E2=TC=a*Q^0 | O2=Revenue Under AC, MC policies | W2=Net Revenue (Rev - TC) | A3=Q | B3=Total Cost1"
+code/legacy/model_spreadsheets/modernized/fixed_cost_allocation_model.xlsx,Sheet3,1,1,0,0,
+code/legacy/model_spreadsheets/modernized/payment_stream_continuous_recovery_model.xlsx,Sheet1,15,16,71,41,A2=Financing Example | A3=MagicAnnPay | B3=123291 | A4=Einfrastructure | B4=1000000 | A5=Ninfrastructure | B5=100000 | A6=Eresidents
+code/legacy/model_spreadsheets/modernized/payment_stream_continuous_recovery_model.xlsx,Sheet2,14705,9,58827,58811,A1=Capital | B1=3354000 | D1=TotalFees | E1==SUM(B6:B14705) | G1=Capital-TotalFees | H1==Capital-TotalFees | A2=P | B2=12900
+code/legacy/model_spreadsheets/modernized/payment_stream_continuous_recovery_model.xlsx,Sheet3,1,1,0,0,

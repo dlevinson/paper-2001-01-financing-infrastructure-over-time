@@ -1,0 +1,23 @@
+source_path,decision,package_path,reason
+/Users/dlev2617/Documents/Papers/Published Papers/FinancingInfrastructure.pdf,include,paper/financing_infrastructure_over_time_published.pdf,Published ASCE article PDF retained as local paper reference subject to publisher terms.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/FixedCostAllocation.xls,include,code/legacy/model_spreadsheets/original/fixed_cost_allocation_model.xls,Model/calculation workbook supporting average-cost and fixed-cost allocation figures.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/PaymentStream.xls,include,code/legacy/model_spreadsheets/original/payment_stream_continuous_recovery_model.xls,Model/calculation workbook supporting continuous recovery example and Table 4.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/finovertime.PDF,exclude,,10-page preprint/draft PDF; final published PDF included from Published Papers.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/radFF2B7 3.PDF,exclude,,Draft/proof PDF variant; final published PDF included from Published Papers.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/info2001.pdf,exclude,,"General informational/source PDF, not paper data/code."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/NetFinOverTime-ASCE.doc,exclude,,Revision manuscript source; final paper PDF included instead.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/NetFinOverTime-TRB.doc,exclude,,"Conference/manuscript draft, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/NetFinOverTime-TRB-ss.doc,exclude,,"Conference/manuscript draft, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/NetFinOverTime1.doc,exclude,,"Manuscript draft, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/NetFinOverTime,exclude,,"Older manuscript draft/source text, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/ASCE1.doc,exclude,,"Cover/administrative file, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/ASCE2.doc,exclude,,"Reviewer response/letter, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/ASCE3.doc,exclude,,"Reviewer response/letter, outside archive boundary."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/FinOverTime.ppt copy,exclude,,"Presentation, not data/code artifact for archive."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/Background,exclude,,"Background prose draft, not data/code."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/General Model,exclude,,Model prose draft; equations appear in paper and calculation workbooks retained.
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/Greenfields,exclude,,"Case-study prose draft, not data/code."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/Leapfrogging,exclude,,"Case-study prose draft, not data/code."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/MCImpactFees,exclude,,"Background/source document, not paper-specific data/code package."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/C5.Cuts (Opt.Subd.Prob Indivis),exclude,,"Old manuscript fragment, not data/code."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCE-FinancingInfrastructure/Cuts.doc,exclude,,"Short manuscript note/fragment, not data/code."
