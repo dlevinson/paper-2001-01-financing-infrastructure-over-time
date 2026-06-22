@@ -1,5 +1,9 @@
 # Financing Infrastructure Over Time
 
+## Contribution
+
+This paper identifies the temporal free-rider problem that arises when the residents who initially finance infrastructure differ from those who ultimately use it. It proposes continuous recovery, a property-rights mechanism through which later arrivals compensate earlier investors, allowing growing communities to coordinate infrastructure timing while retaining economies of scale.
+
 Row ID: `paper-2001-01`
 
 Citation: Levinson, David M. (2001). Financing infrastructure over time. *Journal of Urban Planning and Development*, 127(4), 146-157. https://doi.org/10.1061/(ASCE)0733-9488(2001)127:4(146)
